@@ -1,3 +1,5 @@
+
+
 # abstract
 sublimis was intended to be a DND hosting site where users could create their own custom campaigns. despite the uncomplete state of the project, I learned a lot of web development and database skills from handcoding this.
 
@@ -20,17 +22,18 @@ sublimis was intended to be a DND hosting site where users could create their ow
 - figma for svg creation
 
 # screenshots and demo
-demo video\
-<video width="1920" height="1200" controls>
-  <source src="./screenshots/sublimis-demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+demo video
+
+https://github.com/user-attachments/assets/faec9faa-53f4-471b-a129-3b3e15116b21
 
 home page with 3d dice model
+
 ![home page](./screenshots/main.png)
 
 extending scroll
+
 ![scroll extends](./screenshots/expandedscroll.png)
 
 rough in game page
+
 ![in game chat menu](./screenshots/ingame.png)
