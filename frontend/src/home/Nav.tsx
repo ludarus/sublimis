@@ -50,29 +50,31 @@ export default function NavBar({ userInfo, setInfo }: NavBarProps) {
 			>
 				{typeof userInfo !== 'boolean' ?
 					//signed in
-					<div>
 
-						{
-							// <div className="navbar-element">
-							// 	<Link id="explore-button" className="quicklink" to={`../explore`}>Explore</Link>
-							// </div>
-						}
+					// explore button
+					// <div className="border-4 border-green-500 ">
+					//
+					// 	{
+					// 		// <div className="navbar-element">
+					// 		// 	<Link id="explore-button" className="quicklink" to={`../explore`}>Explore</Link>
+					// 		// </div>
+					// 	}
 
-						<Scroll title={userInfo.name} pic={userInfo.img} >
-							<ScrollElement>
-								settings
-							</ScrollElement>
-							<ScrollElement>
-								other stuff
-							</ScrollElement>
-							<ScrollElement>
-								thingies
-							</ScrollElement>
-							<ScrollElement>
-								<p onClick={googleLogout}>logout</p>
-							</ScrollElement>
-						</Scroll>
-					</div>
+					<Scroll title={userInfo.name} pic={userInfo.img} >
+						<ScrollElement>
+							settings
+						</ScrollElement>
+						<ScrollElement>
+							other stuff
+						</ScrollElement>
+						<ScrollElement>
+							thingies
+						</ScrollElement>
+						<ScrollElement>
+							<p onClick={googleLogout}>logout</p>
+						</ScrollElement>
+					</Scroll>
+					// </div>
 					:
 					//not signed in
 					<GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>

@@ -10,6 +10,7 @@ type ChatElementProps = {
 
 export default function ChatContent({ chatToggled, playerCountToggled, messages, playerlist, sendMessage }: ChatElementProps) {
 
+	// triple nested if statement of doom
 	if (chatToggled) {
 		if (playerCountToggled) {
 			if (playerlist) {
@@ -19,7 +20,7 @@ export default function ChatContent({ chatToggled, playerCountToggled, messages,
 						{
 							playerlist.map((player) => (
 								<li className="player" key={player}>
-									here is da player {player}
+									<h1>{player}</h1>
 								</li>
 							))
 						}

@@ -268,7 +268,7 @@
         "platform": {
             "name": "jvm",
             "config": {
-                "home": "/usr/lib/jvm/java-26-openjdk",
+                "home": "/usr/lib/jvm/java-27-openjdk",
                 "options": [
                     "-Duser.dir=/home/joe/projects/sublimis/backend/project"
                 ]
@@ -277,7 +277,7 @@
                 
             ],
             "runtimeConfig": {
-                "home": "/usr/lib/jvm/java-26-openjdk",
+                "home": "/usr/lib/jvm/java-27-openjdk",
                 "options": [
                     "-Duser.dir=/home/joe/projects/sublimis/backend/project"
                 ]
